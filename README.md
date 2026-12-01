@@ -12,3 +12,4 @@ Osobní stránka Ivana Mytrofanova, školní projekt na přístupnost (SPŠE Je�
 | `prefers-color-scheme: dark` a `prefers-contrast: more` | Kombinace obou nastavení: bílý text na černém pozadí, protože samotný vyšší kontrast by stránku přepnul zpátky na světlou. |
 | `prefers-reduced-motion: reduce` | Vypne vysunutí karet při načtení, zvětšení karty při najetí myší a plynulé rolování, protože pohyb může lidem s poruchou rovnováhy dělat zle. |
 | `prefers-reduced-transparency: reduce` | Karty mají místo poloprůhledného pozadí plnou barvu a nemají rozostření pozadí, aby text na nich byl čitelnější. |
+| `forced-colors: active` | Ve vysokém kontrastu Windows mají karty, skip link a tabulka okraje v systémové barvě CanvasText a fokus barvu Highlight, aby byly vidět i když prohlížeč přepíše všechny barvy. |
