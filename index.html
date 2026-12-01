@@ -5,19 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO (tmavý režim): po přidání tmavého schématu změňte content na "light dark" -->
   <meta name="color-scheme" content="light">
-  <title>TODO: Jméno Příjmení – osobní stránka</title>
+  <title>Ivan Mytrofanov – osobní stránka</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#obsah">Přejít na obsah</a>
 
   <header class="site-header">
-    <h1>TODO: Jméno Příjmení</h1>
-    <p>TODO: jedna věta o vás.</p>
+    <h1>Ivan Mytrofanov</h1>
+    <p>Studuji IT na SPŠE Ječná a píšu aplikace pro iPhone i pro web.</p>
     <nav aria-label="Hlavní navigace">
       <ul>
         <li><a href="#o-mne">O mně</a></li>
         <li><a href="#projekty">Projekty</a></li>
+        <li><a href="#zajmy">Zájmy</a></li>
         <li><a href="#dovednosti">Dovednosti</a></li>
         <li><a href="#kontakt">Kontakt</a></li>
       </ul>
@@ -28,35 +29,113 @@
 
     <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">
       <h2 id="o-mne-nadpis">O mně</h2>
-      <!-- TODO: vložte fotku nebo obrázek do složky img/, odkomentujte řádek níže
-           a vyplňte výstižný alt (u čistě dekorativního obrázku alt prázdný):
-      -->
-      <p>TODO: pár vět o vás.</p>
+      <img src="img/ivan-hory.jpg" width="600" height="800"
+           alt="Já na túře v horách, za mnou skalnaté štíty se sněhem">
+      <p>Jmenuji se Ivan a chodím do třetího ročníku oboru informační technologie na SPŠE Ječná v Praze.
+        Rád dělám aplikace, které pak sám používám, od přehrávače hudby po vyhledávač výletů.
+        Píšu hlavně ve Swiftu a v Javě.</p>
+      <p>Když zrovna neprogramuju, chodím po horách a hraju na kytaru. Taky rád sportuju a koukám na basket a fotbal.</p>
     </section>
 
     <section id="projekty" aria-labelledby="projekty-nadpis">
       <h2 id="projekty-nadpis">Projekty</h2>
-      <!-- TODO: alespoň tři položky, každá s obrázkem. Zkopírujte celý prvek article a upravte ho. -->
       <article class="card">
-        <h3>TODO: název projektu</h3>
-        <p>TODO: stručný popis projektu.</p>
+        <h3>Wayoni</h3>
+        <img src="img/wayoni.png" width="480" height="664" alt="Maskot Wayoni, holka s copánky, která kouká do mapy">
+        <p>Aplikace, která hledá, kam jet na výlet podle toho, co člověka baví. Třeba hory, středověká města
+          nebo místa bez turistů. Místa seřadí podle shody a ukáže i kolik stojí doprava.</p>
+        <p>Backend je v Javě (Spring Boot) s PostgreSQL, web v Reactu a TypeScriptu a iOS aplikace ve SwiftUI.</p>
+        <p><a href="https://wayoni.com">Web aplikace Wayoni</a></p>
+      </article>
+
+      <article class="card">
+        <h3>mMusic</h3>
+        <img src="img/mmusic.jpg" width="400" height="400" alt="Ikona mMusic, oranžové kolečko se soustřednými vlnkami jako gramofonová deska">
+        <p>Můj vlastní přehrávač hudby pro iPhone. Nahraju do něj svoje písničky a mám alba, playlisty,
+          texty písní, které běží spolu s hudbou, a upozornění, když interpret vydá něco nového.
+          Za běhu jde měnit i rychlost a výšku tónu.</p>
+        <p>Napsaný ve SwiftUI a SwiftData.</p>
+        <p><a href="https://github.com/vanish-gold16/mMusic">Zdrojový kód mMusic na GitHubu</a></p>
+      </article>
+
+      <article class="card">
+        <h3>Portfolio mytrofanov.dev</h3>
+        <img src="img/mytrofanov.jpg" width="300" height="309" alt="Logo mého portfolia, bílé písmeno m s tečkou na černém pozadí">
+        <p>Moje osobní portfolio s projekty a zkušenostmi. Je to čisté HTML a CSS a běží na GitHub Pages
+          s vlastní doménou.</p>
+        <p><a href="https://mytrofanov.dev">Portfolio mytrofanov.dev</a></p>
+      </article>
+    </section>
+
+    <section id="zajmy" aria-labelledby="zajmy-nadpis">
+      <h2 id="zajmy-nadpis">Zájmy</h2>
+
+      <article class="card">
+        <h3>Hory</h3>
+        <img src="img/hory.jpg" width="600" height="800" alt="Dřevěná chata na horské louce, za ní skalnaté štíty se sněhem a mraky">
+        <p>Strašně mám rád cestování a hory, zatím jsem na horách už byl v Polsku, Itálii, Rakousku,
+          Švýcarsku, Francii a samozřejmě v Česku.</p>
+      </article>
+
+      <article class="card">
+        <h3>Sport</h3>
+        <img src="img/sport.jpg" width="479" height="800" alt="Ivan Mytrofanov před Mr. Olympia">
+        <p>Rád sportuju a ještě radši se dívám na basket a fotbal. Fandím Realu Madrid, Miami Heat a Lakers.</p>
+      </article>
+
+      <article class="card">
+        <h3>Kytara</h3>
+        <img src="img/kytara.jpg" width="1179" height="617" alt="Notebook ve tmě s otevřeným programem na nahrávání hudby">
+        <p>Hraju na kytaru skoro 11 let, mám za sebou hudební školu a rád se natáčím.</p>
       </article>
     </section>
 
     <section id="dovednosti" aria-labelledby="dovednosti-nadpis">
       <h2 id="dovednosti-nadpis">Dovednosti</h2>
       <table>
-        <caption>TODO: popisek tabulky</caption>
+        <caption>Přehled mých dovedností</caption>
         <thead>
           <tr>
             <th scope="col">Dovednost</th>
             <th scope="col">Úroveň</th>
+            <th scope="col">Kde jsem ji použil</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <th scope="row">TODO: dovednost</th>
-            <td>TODO: úroveň</td>
+            <th scope="row">Swift a SwiftUI</th>
+            <td>pokročilý</td>
+            <td>mMusic, iOS aplikace Wayoni</td>
+          </tr>
+          <tr>
+            <th scope="row">Java a Spring Boot</th>
+            <td>pokročilý</td>
+            <td>backend Wayoni, školní projekty</td>
+          </tr>
+          <tr>
+            <th scope="row">HTML a CSS</th>
+            <td>středně pokročilý</td>
+            <td>portfolio, tahle stránka</td>
+          </tr>
+          <tr>
+            <th scope="row">React a TypeScript</th>
+            <td>středně pokročilý</td>
+            <td>web Wayoni</td>
+          </tr>
+          <tr>
+            <th scope="row">SQL (PostgreSQL)</th>
+            <td>středně pokročilý</td>
+            <td>databáze Wayoni, škola</td>
+          </tr>
+          <tr>
+            <th scope="row">Git a GitHub</th>
+            <td>pokročilý</td>
+            <td>všechny projekty</td>
+          </tr>
+          <tr>
+            <th scope="row">Python</th>
+            <td>začátečník</td>
+            <td>školní cvičení</td>
           </tr>
         </tbody>
       </table>
@@ -65,15 +144,16 @@
     <section id="kontakt" class="card" aria-labelledby="kontakt-nadpis">
       <h2 id="kontakt-nadpis">Kontakt</h2>
       <address>
-        <!-- TODO: e-mail jako odkaz (mailto:), případně město nebo odkaz na profil -->
-        <p>E-mail: <a href="mailto:TODO">TODO</a></p>
+        <p>E-mail: <a href="mailto:mytrofanov.it@gmail.com">mytrofanov.it@gmail.com</a></p>
+        <p>GitHub: <a href="https://github.com/vanish-gold16">Můj profil na GitHubu</a></p>
+        <p>Web: <a href="https://mytrofanov.dev">Portfolio mytrofanov.dev</a></p>
       </address>
     </section>
 
   </main>
 
   <footer>
-    <p>© TODO: rok a jméno</p>
+    <p>© 2026 Ivan Mytrofanov</p>
   </footer>
 </body>
 </html>
