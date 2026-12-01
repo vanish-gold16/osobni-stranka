@@ -1,21 +1,20 @@
 # Zpráva o přístupnosti
 
-Příklady řádků nahraďte vlastními výsledky. Zapište alespoň tři skutečné nálezy
-a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`).
-
 ## Výsledky nástrojů
 
 | Nástroj | Před opravami | Po opravách |
 | --- | --- | --- |
-| Lighthouse (Accessibility) | TODO | TODO |
-| WAVE (Errors a Contrast Errors) | TODO | TODO |
-| Test klávesnicí | TODO | TODO |
+| Lighthouse (Accessibility) | 93 (obrázek bez alt z rozšíření Chrome, ne z mé stránky) | 100 |
+| WAVE (Errors a Contrast Errors) | 1 / 0 (stejný obrázek z rozšíření) | 0 / 0 |
+| Test klávesnicí | skip link ve VoiceOveru nefungoval | všechno funguje |
 
 ## Nalezené problémy a jejich opravy
 
 | Problém | Jak jsem ho našel | Oprava (commit) | Kritérium WCAG |
 | --- | --- | --- | --- |
-| Například: odkaz „Více“ bez popisu | WAVE | `a1b2c3d` | 2.4.4 |
+| Odkazy měly kontrast jen 2,7:1 | kontrola kontrastu | `f094b8f` | 1.4.3 |
+| Tabulka na mobilu přetekla při větším rozestupu textu | test rozestupu textu | `2bac780` | 1.4.12 |
+| Skip link nepřesunul fokus ve VoiceOveru | VoiceOver v Safari | `c81be4e` | 2.4.1 |
 
 ## Test media rules
 
