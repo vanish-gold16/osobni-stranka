@@ -82,8 +82,6 @@ nav a {
 .card {
   background-color: var(--card-bg);
   backdrop-filter: blur(0.5rem);
-  border: 1px solid var(--border);
-  border-radius: 0.5rem;
   padding: 1rem;
   margin-bottom: 1rem;
 }
@@ -192,7 +190,38 @@ footer {
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --bg: #ffffff;
+    --text: #000000;
+    --link: #0000cc;
+    --card-bg: #ffffff;
+    --border: #000000;
+  }
+
+  .card {
+    border: 2px solid var(--border);
+  }
+
+  th,
+  td {
+    border-width: 2px;
+  }
+
+  a {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+  }
+}
+
+/* tmavy rezim + vyssi kontrast, jinak by kontrast prepnul stranku zpatky na svetlou */
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --bg: #000000;
+    --text: #ffffff;
+    --link: #9cc3ff;
+    --card-bg: #000000;
+    --border: #ffffff;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
