@@ -274,6 +274,20 @@ footer {
   }
 }
 
+/* vysoky kontrast ve Windows - jen systemove barvy */
 @media (forced-colors: active) {
-  /* TODO */
+  .card,
+  .skip-link,
+  th,
+  td {
+    border: 2px solid CanvasText;
+  }
+
+  :focus-visible {
+    outline: 3px solid Highlight;
+  }
+
+  a {
+    color: LinkText;
+  }
 }
