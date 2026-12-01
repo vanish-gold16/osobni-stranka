@@ -11,3 +11,4 @@ Osobní stránka Ivana Mytrofanova, školní projekt na přístupnost (SPŠE Je�
 | `prefers-contrast: more` | Text je černý na bílém (kontrast AAA), karty dostanou výrazný černý okraj, okraje tabulky jsou silnější a odkazy výrazně podtržené, aby se stránka dobře četla i se slabším zrakem. |
 | `prefers-color-scheme: dark` a `prefers-contrast: more` | Kombinace obou nastavení: bílý text na černém pozadí, protože samotný vyšší kontrast by stránku přepnul zpátky na světlou. |
 | `prefers-reduced-motion: reduce` | Vypne vysunutí karet při načtení, zvětšení karty při najetí myší a plynulé rolování, protože pohyb může lidem s poruchou rovnováhy dělat zle. |
+| `prefers-reduced-transparency: reduce` | Karty mají místo poloprůhledného pozadí plnou barvu a nemají rozostření pozadí, aby text na nich byl čitelnější. |

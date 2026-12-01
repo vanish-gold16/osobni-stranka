@@ -4,6 +4,7 @@
   --text: #222222;
   --link: #0645ad;
   --card-bg: rgba(255, 255, 255, 0.8);
+  --card-solid: #ffffff;
   --border: #cccccc;
   --focus: #d35400;
 }
@@ -207,6 +208,7 @@ footer {
     --text: #eeeeee;
     --link: #66b3ff;
     --card-bg: rgba(50, 50, 50, 0.8);
+    --card-solid: #323232;
     --border: #555555;
     --focus: #ff8c00;
   }
@@ -263,7 +265,13 @@ footer {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  :root {
+    --card-bg: var(--card-solid);
+  }
+
+  .card {
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
