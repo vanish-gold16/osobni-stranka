@@ -10,3 +10,4 @@ Osobní stránka Ivana Mytrofanova, školní projekt na přístupnost (SPŠE Je�
 | `prefers-color-scheme: dark` | Když má uživatel v systému tmavý režim, stránka přepne barvy v CSS proměnných na tmavé a tmavé jsou i posuvníky, aby stránka v noci neoslňovala. |
 | `prefers-contrast: more` | Text je černý na bílém (kontrast AAA), karty dostanou výrazný černý okraj, okraje tabulky jsou silnější a odkazy výrazně podtržené, aby se stránka dobře četla i se slabším zrakem. |
 | `prefers-color-scheme: dark` a `prefers-contrast: more` | Kombinace obou nastavení: bílý text na černém pozadí, protože samotný vyšší kontrast by stránku přepnul zpátky na světlou. |
+| `prefers-reduced-motion: reduce` | Vypne vysunutí karet při načtení, zvětšení karty při najetí myší a plynulé rolování, protože pohyb může lidem s poruchou rovnováhy dělat zle. |
