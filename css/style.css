@@ -1,3 +1,103 @@
+:root {
+  --bg: #f5f5f5;
+  --text: #222222;
+  --link: #0645ad;
+  --card-bg: rgba(255, 255, 255, 0.8);
+  --border: #cccccc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background-color: var(--bg);
+  background-image: linear-gradient(to bottom, #ffffff, #dde6ee);
+}
+
+header,
+main,
+footer {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+a {
+  color: var(--link);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* navigace */
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+nav a {
+  display: inline-block;
+  padding: 0.25rem 0;
+}
+
+/* karty */
+.card {
+  background-color: var(--card-bg);
+  backdrop-filter: blur(0.5rem);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.card img {
+  display: block;
+  width: auto;
+  max-height: 20rem;
+  margin: 0 auto;
+}
+
+/* tabulka */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+caption {
+  text-align: left;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+th,
+td {
+  border: 1px solid var(--border);
+  padding: 0.5rem;
+  text-align: left;
+}
+
+footer {
+  font-size: 0.875rem;
+}
+
 @media (min-width: 40em) {
   /* TODO */
 }
