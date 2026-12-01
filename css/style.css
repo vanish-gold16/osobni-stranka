@@ -134,6 +134,8 @@ td {
   border: 1px solid var(--border);
   padding: 0.5rem;
   text-align: left;
+  /* dlouha slova se zalomi, jinak tabulka pri vetsim rozestupu textu pretece */
+  overflow-wrap: anywhere;
 }
 
 footer {
