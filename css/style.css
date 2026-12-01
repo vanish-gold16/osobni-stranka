@@ -4,6 +4,7 @@
   --link: #0645ad;
   --card-bg: rgba(255, 255, 255, 0.8);
   --border: #cccccc;
+  --focus: #d35400;
 }
 
 * {
@@ -42,6 +43,25 @@ a {
 img {
   max-width: 100%;
   height: auto;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* skip link je schovany, ukaze se az po stisknuti tabu */
+.skip-link {
+  position: absolute;
+  top: -10rem;
+  left: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #ffffff;
+  border: 2px solid var(--text);
+}
+
+.skip-link:focus {
+  top: 1rem;
 }
 
 /* navigace */
