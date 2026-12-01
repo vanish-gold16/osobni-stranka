@@ -2,6 +2,14 @@
 
 Osobní stránka Ivana Mytrofanova, školní projekt na přístupnost (SPŠE Ječná).
 
+Na stránce je něco o mně, moje projekty (Wayoni, mMusic a portfolio), zájmy, tabulka dovedností a kontakt.
+Je to jen HTML a CSS, stránka splňuje WCAG 2.2 na úrovni AA a přizpůsobí se tomu, co má uživatel
+nastavené v systému (tmavý režim, vyšší kontrast, omezený pohyb a průhlednost, vynucené barvy).
+
+Nasazená verze: https://vanish-gold16.github.io/osobni-stranka/
+
+Zpráva o přístupnosti je v [ACCESSIBILITY.md](ACCESSIBILITY.md).
+
 ## Media rules
 
 | Pravidlo | Co se mění a proč |
